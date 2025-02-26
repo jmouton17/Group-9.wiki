@@ -16,6 +16,7 @@ Here is the Wiki for Clarity.
 1.B.3 Purpose/Values/Mission:
 
 1.B.4 Key Questions:
+
 #JAKES SECTION
 
 1.C. Strategy with Ethical Impacts AND Ethical Safeguards:
