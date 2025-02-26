@@ -16,6 +16,7 @@ Here is the Wiki for Clarity.
  The idea for Clarity comes from the deep lifelong frustration with the limits of traditional standardized education systems, particularly public education systems with declining test scores that have reached dramatically low levels in recent years in America. Many educational models fail to cater to the diverse needs of learners, leaving the learner often disengaged or struggling to keep up. Observing the rapid advancement of artificial intelligence, particularly in large language model's growing ability to learn and explain complex concepts, sparked the inspiration behind Clarity. 
  
 1.B.3 Purpose/Values/Mission:
+ The core purpose of Clarity is to empower all learners to reach their full potential through a personalized education. Our values are deeply rooted in ethical principles and a commitment to social good.
 
 1.B.4 Key Questions:
 
@@ -24,7 +25,8 @@ Here is the Wiki for Clarity.
 1.C. Strategy with Ethical Impacts AND Ethical Safeguards:
 
 1.C.1.1 OKR 1 Objective and Key Result:
-
+ The Clarity AI learning platform will achieve seamless accessibility and engagement through a personalized, AI-driven onboarding system that adapts to each learner's unique needs. 
+ 
 1.C.1.2 OKR 1 Metric(s) with Experiment(s):
 
 1.C.1.3 OKR 1 Ethical Impact(s)/Issues(s)
