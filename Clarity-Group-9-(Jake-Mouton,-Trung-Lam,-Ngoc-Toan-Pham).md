@@ -45,13 +45,21 @@ Here is the Wiki for Clarity.
 
 #NGOC THIS IS YOUR SECTION
 
-1.C.3.1 OKR 3 Objective and Key Result:
+1.C.3.1 OKR 3 Objective and Key Result
+Objective: The machine learning aspect of Clarity’s AI learning platform should provide real-time customization and be more adaptable to the students’ engagement, performance, and feedback.
 
-1.C.3.2 OKR 3 Metric(s) with Experiment(s):
+Key Result: Within the first six months, increase student engagement by 20% through AI-driven course recommendations. Cut drop-off rates by 15% via customized lesson pacing. Improve learning retention by 25% based on AI-powered performance data and analysis.
+
+1.C.3.2 OKR 3 Metric(s) with Experiment(s)
+Metrics: Engagement Rate: Track the average time spent on the platform before and after AI-driven optimization. Drop-off Rate: Measure the proportion of students who stop using the platform after 30 days. Knowledge Retention: Assess quiz and assignment scores before and after personalization implementation.
+
+Experiments: A/B Testing: Analyze student engagement metrics utilizing AI-generated recommendations compared to a control group interacting with static educational material. Survey-Based Feedback: Conduct structured surveys to gather student feedback on the effectiveness of AI-personalized learning. Longitudinal Study: Track knowledge retention improvements over a six-month period, analyzing trends and long-term effectiveness.
 
 1.C.3.3 OKR 3 Ethical Impact(s)/Issues(s)
+Potential Ethical Issues: Bias in AI Algorithms: Another risk of AI in education is potential bias toward certain learning styles, which may disadvantage some students. Data Privacy Concerns: Collecting and analyzing student engagement data must be backed by strong security measures to protect sensitive information. Over-Reliance on AI: Using significant AI-driven inputs at the expense of human instructors may negatively impact educational quality and reduce emotional connections between students and teachers.
 
-1.C.3.4 OKR 3 Ethical Safeguards:
+1.C.3.4 OKR 3 Ethical Safeguards
+Solutions to Address Ethical Issues: Bias Mitigation: Conduct frequent audits and utilize varied datasets to ensure that AI suggestions are not disproportionately benefiting any single demographic. Data Privacy Protection: Integrate end-to-end encryption and anonymization to protect student data while maintaining security compliance. Human-AI Collaboration: AI should augment the learning community and assist teachers, not replace them. Maintain human oversight to ensure that AI remains a supportive tool rather than a dominant force in education.
 
 2: Cultural Policy 
 
