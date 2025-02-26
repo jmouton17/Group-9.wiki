@@ -55,7 +55,7 @@ Here is the Wiki for Clarity.
 
 2.C. Summary
 
-Items 3: Ethics Policy
+3: Ethics Policy
 
 3.A. Core Items:
 
