@@ -13,7 +13,8 @@ Here is the Wiki for Clarity.
  Our primary goal is to revolutionize the education landscape by creating an AI-driven platform for all individuals that personalizes learning experiences at scale. We aim to achieve this by developing sophisticated AI algorithms that are constantly updated to keep up with cutting edge machine learning methods and papers, that can understand individual learning styles, preferences, and paces to adapt any and all learning content to fit all needs. 
 
 1.B.2 Idea Origination:
-
+ The idea for Clarity comes from the deep lifelong frustration with the limits of traditional standardized education systems, particularly public education systems with declining test scores that have reached dramatically low levels in recent years in America. Many educational models fail to cater to the diverse needs of learners, leaving the learner often disengaged or struggling to keep up. Observing the rapid advancement of artificial intelligence, particularly in large language model's growing ability to learn and explain complex concepts, sparked the inspiration behind Clarity. 
+ 
 1.B.3 Purpose/Values/Mission:
 
 1.B.4 Key Questions:
