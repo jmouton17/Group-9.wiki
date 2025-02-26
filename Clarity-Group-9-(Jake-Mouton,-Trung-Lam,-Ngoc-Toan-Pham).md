@@ -63,8 +63,8 @@ Here is the Wiki for Clarity.
 
 3.B. Board:
 
-4: Youtube Presentation
+4 Youtube Presentation:
 
-5: References
+5 References:
 
 
