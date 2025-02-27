@@ -31,10 +31,15 @@ Here is the Wiki for Clarity.
 1.C. Strategy with Ethical Impacts AND Ethical Safeguards:
 
 1.C.1.1 OKR 1 Objective and Key Result:
- The Clarity AI learning platform will achieve seamless accessibility and engagement through a personalized, AI-driven onboarding system that adapts to each learner's unique needs. 
+
+ Objective:
+The Clarity AI learning platform will achieve seamless accessibility and engagement through a personalized, AI-driven entry system that suits all users needs. 
+
+ Key Result:
+ By the end of Q2 achieve a 75% onboarding completion rate and a 70% satisfaction score(on a scale from 0-10 scale) among new users.
 
 1.C.1.2 OKR 1 Metric(s) with Experiment(s):
-
+ 
 1.C.1.3 OKR 1 Ethical Impact(s)/Issues(s)
 
 1.C.1.4 OKR 1 Ethical Safeguards:
@@ -42,6 +47,14 @@ Here is the Wiki for Clarity.
 #TRUNG LAO THIS IS YOUR SECTION
 
 1.C.2.1 OKR 2 Objective and Key Result:
+
+ Objective:
+
+ Clarity will continue to refine its curriculum recommendation engine to deliver better personalized courses to improve learner's progress and outcomes. 
+ Key Result:
+
+ Within 12 months a 15% increase in pre/post test score gain and a 20% boost in course completion rates.
+
 
 1.C.2.2 OKR 2 Metric(s) with Experiment(s):
 
