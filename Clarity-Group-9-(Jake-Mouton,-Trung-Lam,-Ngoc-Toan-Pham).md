@@ -19,6 +19,9 @@ Here is the Wiki for Clarity.
  The core purpose of Clarity is to empower all learners to reach their full potential through a personalized education. Our values are deeply rooted in ethical principles and a commitment to social good.
 
 1.B.4 Key Questions:
+ How can we ensure that personalized learning remains accessible and equitable while rigorously protecting each user's data privacy?
+ In what ways can artificial intelligence support and enhance human teaching to preserve teacher jobs and the teacher-student connection?
+ How do we continue to identify and correct biases within the algorithms so that every learner from every background receives fair and balanced educational content?
 
 #JAKES SECTION
 
