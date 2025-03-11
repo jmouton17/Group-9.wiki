@@ -48,9 +48,11 @@ The Clarity platform will enhance user accessibility and engagement by implement
 
 1.C.2.1 OKR 2 Objective and Key Result:
 
- Objective: Implement and scale Clarity’s AI-driven personalized learning platform in 50 K-12 schools within 12 months to improve student engagement and academic performance in underserved communities.
+ Objective: 
+Strengthen data-driven insights for educators by enhancing Clarity’s analytics dashboard to provide real-time, actionable learning metrics.
 
-Within 6 months Clarity will hope to achieve a 20% increase in student engagement within participating schools, measured through AI-based interaction tracking and quiz completion rates, as well as reducing drop-off rates by 15% among struggling students through AI-powered tutoring and personalized learning paths.
+Key Result:
+We should launch an upgraded analytics dashboard with at least 5 new AI-driven insights such as learning pace prediction, and engagement heatmaps by the end of Q3 and achieve a 20% increase in educator adoption of the analytics dashboard, measured by login frequency and feature utilization.
 
 1.C.2.2 OKR 2 Metric(s) with Experiment(s):
 
@@ -61,9 +63,11 @@ Within 6 months Clarity will hope to achieve a 20% increase in student engagemen
 #NGOC THIS IS YOUR SECTION
 
 1.C.3.1 OKR 3 Objective and Key Result
-Objective: The machine learning aspect of Clarity’s AI learning platform should provide real-time customization and be more adaptable to the students’ engagement, performance, and feedback.
+Objective:
+ The machine learning aspect of Clarity’s AI learning platform should provide real-time customization and be more adaptable to the students’ engagement, performance, and feedback.
 
-Key Result: Within the first six months, increase student engagement by 20% through AI-driven course recommendations. Cut drop-off rates by 15% via customized lesson pacing. Improve learning retention by 25% based on AI-powered performance data and analysis.
+Key Result:
+ Within the first six months, increase student engagement by 20% through AI-driven course recommendations. Cut drop-off rates by 15% via customized lesson pacing. Improve learning retention by 25% based on AI-powered performance data and analysis.
 
 1.C.3.2 OKR 3 Metric(s) with Experiment(s)
 Metrics: Engagement Rate: Track the average time spent on the platform before and after AI-driven optimization. Drop-off Rate: Measure the proportion of students who stop using the platform after 30 days. Knowledge Retention: Assess quiz and assignment scores before and after personalization implementation.
