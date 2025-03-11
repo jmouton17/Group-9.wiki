@@ -33,10 +33,10 @@ Here is the Wiki for Clarity.
 1.C.1.1 OKR 1 Objective and Key Result:
 
  Objective:
-The Clarity AI learning platform will achieve seamless accessibility and engagement through a personalized, AI-driven entry system that suits all users needs. 
+The Clarity platform will enhance user accessibility and engagement by implementing an AI-driven onboarding system that personalizes learning paths based on user preferences and needs. 
 
  Key Result:
- By the end of Q2 achieve a 75% onboarding completion rate and a 70% satisfaction score(on a scale from 0-10 scale) among new users.
+ By the end of Q2 achieve a 75% onboarding completion rate. This is defined as users complete profile setup and finish the first interactive module. 
 
 1.C.1.2 OKR 1 Metric(s) with Experiment(s):
  
