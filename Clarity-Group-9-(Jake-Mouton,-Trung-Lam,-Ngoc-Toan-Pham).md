@@ -63,6 +63,7 @@ We should launch an upgraded analytics dashboard with at least 5 new AI-driven i
 #NGOC THIS IS YOUR SECTION
 
 1.C.3.1 OKR 3 Objective and Key Result
+
 Objective:
  The machine learning aspect of Clarity’s AI learning platform should provide real-time customization and be more adaptable to the students’ engagement, performance, and feedback.
 
