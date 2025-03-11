@@ -48,13 +48,9 @@ The Clarity AI learning platform will achieve seamless accessibility and engagem
 
 1.C.2.1 OKR 2 Objective and Key Result:
 
- Objective:
+ Objective: Implement and scale Clarity’s AI-driven personalized learning platform in 50 K-12 schools within 12 months to improve student engagement and academic performance in underserved communities.
 
- Clarity will continue to refine its curriculum recommendation engine to deliver better personalized courses to improve learner's progress and outcomes. 
- Key Result:
-
- Within 12 months a 15% increase in pre/post test score gain and a 20% boost in course completion rates.
-
+Within 6 months Clarity will hope to achieve a 20% increase in student engagement within participating schools, measured through AI-based interaction tracking and quiz completion rates, as well as reducing drop-off rates by 15% among struggling students through AI-powered tutoring and personalized learning paths.
 
 1.C.2.2 OKR 2 Metric(s) with Experiment(s):
 
