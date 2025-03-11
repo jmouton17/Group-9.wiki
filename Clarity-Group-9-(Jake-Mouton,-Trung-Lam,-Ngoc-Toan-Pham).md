@@ -39,7 +39,10 @@ The Clarity platform will enhance user accessibility and engagement by implement
  By the end of Q2 achieve a 75% onboarding completion rate. This is defined as users complete profile setup and finish the first interactive module. 
 
 1.C.1.2 OKR 1 Metric(s) with Experiment(s):
- 
+
+ Our first metric will be the percentage of users who complete both profile setup and the first interactive module out of the total users who start the onboarding process. We will calculate the onboarding completion rate by taking the number of users who complete onboarding divided by the number of users who start onboarding, and multiply that number by 100. 
+For this first experiment we will identify drop-off points in the onboarding process to optimize completion rates by using internal analytics tools such as google analytics. We will track how many steps are completed in the onboarding process. Steps such as account creation, profile setup, a quiz to test their learning preference, and their first interactive module. Upon analyzing the drop off-rates we will run an A/B test to compare different onboarding flows to see which improves completion rates. If onboarding completion reaches 75% or higher, the experiment is successful.
+
 1.C.1.3 OKR 1 Ethical Impact(s)/Issues(s)
 
 1.C.1.4 OKR 1 Ethical Safeguards:
