@@ -10,15 +10,19 @@ Here is the Wiki for Clarity.
  Clarity is a company envisioning the near-future where education is no longer a one-size fits-all system. Clarity is a dynamic, personalized quest for every learner, regardless of their background or location. Our long-term vision is to democratize access to premium tailored education globally, using the growing power of artificial intelligence to help each individual reach their potential. We want to create a world where learning is always engaging, effective, and adapting to evolving needs of individuals and society as a whole. Creating a culture of accessible lifelong learning in the world. 
 
 1.B.1 Goals:
+
  Our primary goal is to revolutionize the education landscape by creating an AI-driven platform for all individuals that personalizes learning experiences at scale. We aim to achieve this by developing sophisticated AI algorithms that are constantly updated to keep up with cutting edge machine learning methods and papers, that can understand individual learning styles, preferences, and paces to adapt any and all learning content to fit all needs. 
 
 1.B.2 Idea Origination:
+
  The idea for Clarity comes from the deep lifelong frustration with the limits of traditional standardized education systems, particularly public education systems with declining test scores that have reached dramatically low levels in recent years in America. Many educational models fail to cater to the diverse needs of learners, leaving the learner often disengaged or struggling to keep up. Observing the rapid advancement of artificial intelligence, particularly in large language model's growing ability to learn and explain complex concepts, sparked the inspiration behind Clarity. 
  
 1.B.3 Purpose/Values/Mission:
+
  The core purpose of Clarity is to empower all learners to reach their full potential through a personalized education. Our values are deeply rooted in ethical principles and a commitment to social good.
 
 1.B.4 Key Questions:
+
  How can we ensure that personalized learning remains accessible and equitable while rigorously protecting each user's data privacy?
 
  In what ways can artificial intelligence support and enhance human teaching to preserve teacher jobs and the teacher-student connection?
