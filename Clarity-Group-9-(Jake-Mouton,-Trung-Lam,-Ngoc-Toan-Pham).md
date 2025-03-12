@@ -51,9 +51,9 @@ Clarity’s objective of enhancing user accessibility and engagement through an 
 
 The onboarding process requires collecting personal user data, including learning preferences and possibly demographic information. If mishandled, this data could be misused, leading to privacy violations. Storing and processing user data in cloud-based AI models with encryption still exposes users to risks of data breaches or unauthorized access. A scenario where a data breach occurs, users’ personal learning preferences and sensitive education data could be leaked, harming user trust and violating data protection regulations such as GDPR and CCPA.
 
- 	A real-word example of a privacy breach impacting education platforms is the 2020 ProctorU data leak, where thousands of students’ personal data were exposed due to inadequate security measures [1]. This incident highlights the risks associated with collecting and storing personal data in educational AI-driven systems. Clarity must ensure ethical AI use by implementing robust privacy policies and user transparency measures.
+A real-word example of a privacy breach impacting education platforms is the 2020 ProctorU data leak, where thousands of students’ personal data were exposed due to inadequate security measures [1]. This incident highlights the risks associated with collecting and storing personal data in educational AI-driven systems. Clarity must ensure ethical AI use by implementing robust privacy policies and user transparency measures.
 
-	The ethical concerns around Clarity also closely relate to Apple Inc. v. Pepper antitrust case, as Apple’s focus on controlling their App store ecosystem raised concerns about conflicting interests, as Apple potentially prioritized profits or ease-of-operation over user rights or market fairness, resulting in monopolistic behavior [3]. 
+The ethical concerns around Clarity also closely relate to Apple Inc. v. Pepper antitrust case, as Apple’s focus on controlling their App store ecosystem raised concerns about conflicting interests, as Apple potentially prioritized profits or ease-of-operation over user rights or market fairness, resulting in monopolistic behavior [3]. 
 
 Students Stakeholder Analysis: 
 
