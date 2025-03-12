@@ -9,7 +9,7 @@ Here is the Wiki for Clarity.
 
 1.B.
 
- Clarity is a company envisioning the near-future where education is no longer a one-size fits-all system. Clarity is a dynamic, personalized quest for every learner, regardless of their background or location. Our long-term vision is to democratize access to premium tailored education globally, using the growing power of artificial intelligence to help each individual reach their potential. We want to create a world where learning is always engaging, effective, and adapting to evolving needs of individuals and society as a whole. Creating a culture of accessible lifelong learning in the world. 
+Clarity is an AI-driven education platform that personalizes learning experiences through adaptive content, real-time performances analytics, and AI-powered tutoring. Our company envisions a future where education is no longer a one-size-fits-all system, but a dynamic and personalized journey for every learner, regardless of their background or location. Our long-term vision is to democratize access to high-quality, tailored education globally, leveraging the power of artificial intelligence to unlock each individual’s unique potential. Our platform serves multiple stakeholders, including students seeking customized learning, educators, institutions aiming to improve academic outcomes, regulators such as the DOE, and parents tracking progress. Our primary customer base includes high school and college students aged 15-25 from diverse racial backgrounds and varying socioeconomic statuses. Interests typically include technology, personalized learning, and educational achievement. Computation is handled via cloud-based AI models that analyze user interactions in real time, while data is securely stored on encrypted cloud servers to ensure scalability and privacy. We strive to create a world where learning is engaging, effective, and adapts to the evolving needs of individuals and society to foster a culture of lifelong learning and empowerment to ensure every learner reaches their full potential.
 
 1.B.1 Goals:
 
@@ -38,20 +38,27 @@ Here is the Wiki for Clarity.
 
 1.C.1.1 OKR 1 Objective and Key Result:
 
- Objective:
-The Clarity platform will enhance user accessibility and engagement by implementing an AI-driven onboarding system that personalizes learning paths based on user preferences and needs. 
-
- Key Result:
- By the end of Q2 achieve a 75% onboarding completion rate. This is defined as users complete profile setup and finish the first interactive module. 
+ Clarity will enhance user accessibility and engagement by implementing an AI-driven onboarding system that personalizes learning paths based on user preferences and needs to achieve a 75% onboarding completion rate within 6 months. This is defined as users complete profile setup and finishing the first interactive module. Our primary demographic includes students aged 15-25, coming from varying socioeconomic background, and diverse racial and ethnic groups. Their interests generally center around technology, personalized learning methods, and academic improvement. Key stakeholders as mentioned above are the students, educators, institutions adopting the technology, parents overseeing their children’s education, and governmental bodies such as the US department of Education that regulate data protection standards. The relationship between stakeholders in Clarity’s ecosystem revolves around a shared goal of improved educational outcomes. 
 
 1.C.1.2 OKR 1 Metric(s) with Experiment(s):
 
- Our first metric will be the percentage of users who complete both profile setup and the first interactive module out of the total users who start the onboarding process. We will calculate the onboarding completion rate by taking the number of users who complete onboarding divided by the number of users who start onboarding, and multiply that number by 100. 
+ Our first metric will be the percentage of users who complete both profile setup and the first interactive module out of the total users who start the onboarding process. We will calculate the onboarding completion rate by taking the number of users who complete onboarding divided by the number of users who start onboarding and multiply that number by 100. 
 For this first experiment we will identify drop-off points in the onboarding process to optimize completion rates by using internal analytics tools such as google analytics. We will track how many steps are completed in the onboarding process. Steps such as account creation, profile setup, a quiz to test their learning preference, and their first interactive module. Upon analyzing the drop off-rates we will run an A/B test to compare different onboarding flows to see which improves completion rates. If onboarding completion reaches 75% or higher, the experiment is successful.
 
 1.C.1.3 OKR 1 Ethical Impact(s)/Issues(s)
 
+Clarity’s objective of enhancing user accessibility and engagement through an AI-driven onboarding system presents multiple ethical considerations. While AI-driven personalization can improve educational experiences, it can also introduce ethical risks, such as data privacy, potential biases, and conflicting interests.
+	The onboarding process requires collecting personal user data, including learning preferences and possibly demographic information. If mishandled, this data could be misused, leading to privacy violations. Storing and processing user data in cloud-based AI models with encryption still exposes users to risks of data breaches or unauthorized access. A scenario where a data breach occurs, users’ personal learning preferences and sensitive education data could be leaked, harming user trust and violating data protection regulations such as GDPR and CCPA.
+ 	A real-word example of a privacy breach impacting education platforms is the 2020 ProctorU data leak, where thousands of students’ personal data were exposed due to inadequate security measures [1]. This incident highlights the risks associated with collecting and storing personal data in educational AI-driven systems. Clarity must ensure ethical AI use by implementing robust privacy policies and user transparency measures.
+	The ethical concerns around Clarity also closely relate to Apple Inc. v. Pepper antitrust case, as Apple’s focus on controlling their App store ecosystem raised concerns about conflicting interests, as Apple potentially prioritized profits or ease-of-operation over user rights or market fairness, resulting in monopolistic behavior [3]. 
+
 1.C.1.4 OKR 1 Ethical Safeguards:
+
+To mitigate these risks, Clarity should prioritize transparency, privacy, protection, fairness, and responsible design. 
+First, our Ai system will clearly communicate to users how recommendations are determined. For instance, users will receive concise, accessible explanations detailing the data and reasoning behind decisions when the AI system provides personalized content and explanations. 
+To strengthen data privacy safeguards, we will implement AES-256 encryption standards for data at rest and TLS 1.3 for data in transit [2]. These will be necessary encryption protocols for data storage and transmission. We will also be actively involving cybersecurity experts to regularly audit our cloud infrastructure for vulnerabilities. Users will also have full control over their personal data through intuitive privacy settings, designed to comply with data protections regulations. 
+To address fairness and algorithmic bias, Clarity will regular audit AI models to verify equal performance across diverse student demographics. Collaborating with educational and ethical experts, these audits will check for biases related age, gender, ethnicity, and socioeconomic status. If bias is detected, corrective measures such as retraining the model with balanced datasets will be implemented. 
+Finally, we prioritize genuine user engagement over purely statistical completion metrics to avoid manipulative onboarding practices. Success metrics will emphasize meaningful user interactions and actual learning outcomes. For example, we will monitor user satisfaction scores, knowledge retention rates, and long-term engagement rather than just superficial metrics alone. 
 
 #TRUNG LAO THIS IS YOUR SECTION
 
