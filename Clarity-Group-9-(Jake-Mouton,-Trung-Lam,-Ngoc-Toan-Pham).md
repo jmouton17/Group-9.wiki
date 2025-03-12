@@ -57,7 +57,8 @@ The ethical concerns around Clarity also closely relate to Apple Inc. v. Pepper 
 
 Students Stakeholder Analysis: 
 
-The financial risk is low but AI-driven personalization collects learning behaviors and preferences, which could be used inappropriately if not properly secured leading to a mid-level privacy risk. The AI may optimize onboarding for completion rates rather than true engagement, affecting students’ ability to learn effectively which creates a mid-level conflicting interest risk. If students are unaware of how their data is used, it could violate their autonomy and consent rights which puts violation of rights at the mid-level. 
+The financial risk is low but AI-driven personalization collects learning behaviors and preferences, which could be used inappropriately if not properly secured leading to a mid-level privacy risk. The AI may optimize onboarding for completion rates rather than true engagement, affecting students’ ability to learn effectively which creates a mid-level conflicting interest risk. If students are unaware of how their data is used, it could violate their autonomy and consent rights which puts violation of rights at the mid-level.
+ 
 Educators Stakeholder Analysis:
 
 Educators may have limited control over how AI adapts content, leading to concerns about surveillance putting the privacy risk at mid-level. They may want to adjust content manually, but the AI might restrict customization, limiting their teaching flexibility leading to a mid-level conflicting interest risk. If AI overwrites teacher input without clear justification this could infringe on academic autonomy leading to a mid-level violation of rights risk. 
@@ -65,11 +66,15 @@ Educators may have limited control over how AI adapts content, leading to concer
 Institutions Stakeholder Analysis: 
 
 Institutions might need additional resources to integrate AI onboarding, posing moderate privacy and financial risks. Schools want measurable success metrics, but prioritizing completion rates over learning outcomes may create misaligned incentives creating a mid-level conflicting interest risk. 
+
 Parents Stakeholder Analysis:
+
 Parents might not fully understand how their child’s data is collected and used, raising concerns of privacy putting the privacy risk at a mid-level. Parents generally support personalized learning, but may disagree with AI-based decisions if they feel the system isn’t beneficial putting the conflicting interest risk at a high-level. Violation of rights risk is mid-level if data is used without explicit parental consent. 
+
 Regulators Stakeholder Analysis:
 
 Regulatory stakeholders carry moderate privacy and conflict of interest risks as they balance innovative technologies with enforcing data protection policies. Financial risk to regulators is low but there is a large oversight responsibility. 
+
 Clarity Stakeholder Analysis:
 
 A high financial risk is appropriate because the company’s operating model depends on expensive, cutting-edge technology with rigorous regulatory compliance which is expensive. Although privacy concerns are higher for end users, if our safeguards are implemented the company should face a lower direct privacy risk. With a drive for quick metrics and financial returns there is high conflicting interest risk since these goals can clash with ethical imperatives and user empowerment. Since Clarity prioritizes informed user consent, safeguards, and transparency, so the risk of violation of rights is low. 
