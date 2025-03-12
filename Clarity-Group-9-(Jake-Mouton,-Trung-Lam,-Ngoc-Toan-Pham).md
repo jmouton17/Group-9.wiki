@@ -48,9 +48,32 @@ For this first experiment we will identify drop-off points in the onboarding pro
 1.C.1.3 OKR 1 Ethical Impact(s)/Issues(s)
 
 Clarity’s objective of enhancing user accessibility and engagement through an AI-driven onboarding system presents multiple ethical considerations. While AI-driven personalization can improve educational experiences, it can also introduce ethical risks, such as data privacy, potential biases, and conflicting interests.
+
 	The onboarding process requires collecting personal user data, including learning preferences and possibly demographic information. If mishandled, this data could be misused, leading to privacy violations. Storing and processing user data in cloud-based AI models with encryption still exposes users to risks of data breaches or unauthorized access. A scenario where a data breach occurs, users’ personal learning preferences and sensitive education data could be leaked, harming user trust and violating data protection regulations such as GDPR and CCPA.
+
  	A real-word example of a privacy breach impacting education platforms is the 2020 ProctorU data leak, where thousands of students’ personal data were exposed due to inadequate security measures [1]. This incident highlights the risks associated with collecting and storing personal data in educational AI-driven systems. Clarity must ensure ethical AI use by implementing robust privacy policies and user transparency measures.
+
 	The ethical concerns around Clarity also closely relate to Apple Inc. v. Pepper antitrust case, as Apple’s focus on controlling their App store ecosystem raised concerns about conflicting interests, as Apple potentially prioritized profits or ease-of-operation over user rights or market fairness, resulting in monopolistic behavior [3]. 
+
+Students Stakeholder Analysis: 
+
+The financial risk is low but AI-driven personalization collects learning behaviors and preferences, which could be used inappropriately if not properly secured leading to a mid-level privacy risk. The AI may optimize onboarding for completion rates rather than true engagement, affecting students’ ability to learn effectively which creates a mid-level conflicting interest risk. If students are unaware of how their data is used, it could violate their autonomy and consent rights which puts violation of rights at the mid-level. 
+Educators Stakeholder Analysis:
+
+Educators may have limited control over how AI adapts content, leading to concerns about surveillance putting the privacy risk at mid-level. They may want to adjust content manually, but the AI might restrict customization, limiting their teaching flexibility leading to a mid-level conflicting interest risk. If AI overwrites teacher input without clear justification this could infringe on academic autonomy leading to a mid-level violation of rights risk. 
+
+Institutions Stakeholder Analysis: 
+
+Institutions might need additional resources to integrate AI onboarding, posing moderate privacy and financial risks. Schools want measurable success metrics, but prioritizing completion rates over learning outcomes may create misaligned incentives creating a mid-level conflicting interest risk. 
+Parents Stakeholder Analysis:
+Parents might not fully understand how their child’s data is collected and used, raising concerns of privacy putting the privacy risk at a mid-level. Parents generally support personalized learning, but may disagree with AI-based decisions if they feel the system isn’t beneficial putting the conflicting interest risk at a high-level. Violation of rights risk is mid-level if data is used without explicit parental consent. 
+Regulators Stakeholder Analysis:
+
+Regulatory stakeholders carry moderate privacy and conflict of interest risks as they balance innovative technologies with enforcing data protection policies. Financial risk to regulators is low but there is a large oversight responsibility. 
+Clarity Stakeholder Analysis:
+
+A high financial risk is appropriate because the company’s operating model depends on expensive, cutting-edge technology with rigorous regulatory compliance which is expensive. Although privacy concerns are higher for end users, if our safeguards are implemented the company should face a lower direct privacy risk. With a drive for quick metrics and financial returns there is high conflicting interest risk since these goals can clash with ethical imperatives and user empowerment. Since Clarity prioritizes informed user consent, safeguards, and transparency, so the risk of violation of rights is low. 
+
 
 1.C.1.4 OKR 1 Ethical Safeguards:
 
