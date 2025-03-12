@@ -42,53 +42,60 @@ Clarity is an AI-driven education platform that personalizes learning experience
 
 1.C.1.2 OKR 1 Metric(s) with Experiment(s):
 
- Our first metric will be the percentage of users who complete both profile setup and the first interactive module out of the total users who start the onboarding process. We will calculate the onboarding completion rate by taking the number of users who complete onboarding divided by the number of users who start onboarding and multiply that number by 100. 
-For this first experiment we will identify drop-off points in the onboarding process to optimize completion rates by using internal analytics tools such as google analytics. We will track how many steps are completed in the onboarding process. Steps such as account creation, profile setup, a quiz to test their learning preference, and their first interactive module. Upon analyzing the drop off-rates we will run an A/B test to compare different onboarding flows to see which improves completion rates. If onboarding completion reaches 75% or higher, the experiment is successful.
+	One metric will be the percentage of users who complete both the profile setup and the first interactive module out of the total users who start the onboarding process. We will calculate the onboarding completion rate by taking the number of users who complete onboarding divided by the number of users who start onboarding, then multiply that number by 100. 
+
+        For this first experiment we will identify drop-off points in the onboarding process to optimize completion rates by using internal analytics tools such as Google analytics. We will track how many steps are completed in the onboarding process. Steps such as account creation, profile setup, a quiz to test their learning preference, and their first interactive module. After analyzing the drop-off rates, we will run an A/B test to compare different onboarding flows to see which improves completion rates. If onboarding completion reaches 75% or higher, the experiment is successful.
 
 1.C.1.3 OKR 1 Ethical Impact(s)/Issues(s)
 
-Clarity’s objective of enhancing user accessibility and engagement through an AI-driven onboarding system presents multiple ethical considerations. While AI-driven personalization can improve educational experiences, it can also introduce ethical risks, such as data privacy, potential biases, and conflicting interests.
+	Clarity's goal of making user onboarding more accessible and engaging with AI comes with a few ethical challenges. While AI-driven personalization can enhance learning experiences, it also raises concerns about data privacy, potential biases, and conflicts of interest.
 
-The onboarding process requires collecting personal user data, including learning preferences and possibly demographic information. If mishandled, this data could be misused, leading to privacy violations. Storing and processing user data in cloud-based AI models with encryption still exposes users to risks of data breaches or unauthorized access. A scenario where a data breach occurs, users’ personal learning preferences and sensitive education data could be leaked, harming user trust and violating data protection regulations such as GDPR and CCPA.
+	The onboarding process requires collecting personal user data, including learning preferences and possibly demographic information. If mishandled, this data could be misused, leading to privacy violations. Storing and processing user data in cloud-based AI models with encryption can still expose users to risks of data breaches or unauthorized access. In a scenario where a data breach occurs, a user’s personal learning preferences and sensitive education data could be leaked, harming user trust and violating data protection regulations such as GDPR.
 
-A real-word example of a privacy breach impacting education platforms is the 2020 ProctorU data leak, where thousands of students’ personal data were exposed due to inadequate security measures [1]. This incident highlights the risks associated with collecting and storing personal data in educational AI-driven systems. Clarity must ensure ethical AI use by implementing robust privacy policies and user transparency measures.
+ 	A real-word example of a privacy breach impacting education platforms is the 2020 ProctorU data leak, where thousands of students’ personal data were exposed due to inadequate security measures [1]. This incident highlights the risks associated with collecting and storing personal data in educational AI-driven systems. Clarity must ensure ethical AI use by implementing robust privacy policies and user transparency measures.
 
-The ethical concerns around Clarity also closely relate to Apple Inc. v. Pepper antitrust case, as Apple’s focus on controlling their App store ecosystem raised concerns about conflicting interests, as Apple potentially prioritized profits or ease-of-operation over user rights or market fairness, resulting in monopolistic behavior [3]. 
+	The ethical concerns around Clarity also closely relate to Apple Inc. v. Pepper antitrust case, as Apple’s focus on controlling their App store ecosystem raised concerns about conflicting interests, as Apple potentially prioritized profits or ease-of-operation over user rights or market fairness, resulting in monopolistic behavior [2]. Clarity may be faced with similar ethical issues of balancing commercial objectives with user-centered ethical standards. 
+
+Expected Ethical Impact Risk Table:
+![image](https://github.com/user-attachments/assets/34d801e2-87e3-4a23-b8f5-5655f7491b15)
+
 
 Students Stakeholder Analysis: 
 
-The financial risk is low but AI-driven personalization collects learning behaviors and preferences, which could be used inappropriately if not properly secured leading to a mid-level privacy risk. The AI may optimize onboarding for completion rates rather than true engagement, affecting students’ ability to learn effectively which creates a mid-level conflicting interest risk. If students are unaware of how their data is used, it could violate their autonomy and consent rights which puts violation of rights at the mid-level.
+The financial risk for students is minimal. AI-driven personalization gathers data on their learning behaviors and preferences. If not properly secured, this data could be misused, posing a moderate privacy risk. AI may also focus more on boosting onboarding completion rates rather than fostering genuine engagement, which could hinder students' ability to learn effectively, creating a moderate conflict of interest. If students aren’t fully informed about how their data is being used, it could undermine their consent rights, which makes the risk of rights violations at a mid-level.
  
 Educators Stakeholder Analysis:
 
-Educators may have limited control over how AI adapts content, leading to concerns about surveillance putting the privacy risk at mid-level. They may want to adjust content manually, but the AI might restrict customization, limiting their teaching flexibility leading to a mid-level conflicting interest risk. If AI overwrites teacher input without clear justification this could infringe on academic autonomy leading to a mid-level violation of rights risk. 
+Teachers aren't likely to face much financial risk, but there's a moderate privacy concern if the AI collects data about their teaching style or classroom interactions without clear transparency. They might also feel frustrated if the AI system limits their ability to customize lessons, causing tension between their own teaching goals and the system's objectives leading to a mid-level conflict of interest. Additionally, if the AI makes changes to their materials without clear explanations, it could present a moderate risk to their rights. 
 
 Institutions Stakeholder Analysis: 
 
-Institutions might need additional resources to integrate AI onboarding, posing moderate privacy and financial risks. Schools want measurable success metrics, but prioritizing completion rates over learning outcomes may create misaligned incentives creating a mid-level conflicting interest risk. 
+Institutions might need additional resources to integrate AI onboarding, causing moderate privacy and financial risks. Schools want measurable success metrics, but prioritizing completion rates over learning outcomes may create a mid-level conflicting interest risk with misaligned incentives. 
 
 Parents Stakeholder Analysis:
 
-Parents might not fully understand how their child’s data is collected and used, raising concerns of privacy putting the privacy risk at a mid-level. Parents generally support personalized learning, but may disagree with AI-based decisions if they feel the system isn’t beneficial putting the conflicting interest risk at a high-level. Violation of rights risk is mid-level if data is used without explicit parental consent. 
+Parents may not always grasp how their child's data is collected and used, which raises moderate privacy concerns. While most parents support personalized learning, they might push back against AI-driven decisions if they feel the system isn’t truly helping their child, making the risk of conflicting interests high. If data is used without clear parental consent, the risk of rights violations goes to a moderate level. 
 
 Regulators Stakeholder Analysis:
 
-Regulatory stakeholders carry moderate privacy and conflict of interest risks as they balance innovative technologies with enforcing data protection policies. Financial risk to regulators is low but there is a large oversight responsibility. 
+Regulatory stakeholders face a moderate risk when it comes to privacy and conflicts of interest since they have to juggle pushing innovation with enforcing data protection rules. While they have a low financial risk, there is a large oversight responsibility.
 
 Clarity Stakeholder Analysis:
 
-A high financial risk is appropriate because the company’s operating model depends on expensive, cutting-edge technology with rigorous regulatory compliance which is expensive. Although privacy concerns are higher for end users, if our safeguards are implemented the company should face a lower direct privacy risk. With a drive for quick metrics and financial returns there is high conflicting interest risk since these goals can clash with ethical imperatives and user empowerment. Since Clarity prioritizes informed user consent, safeguards, and transparency, so the risk of violation of rights is low. 
+A high financial risk makes sense because the company relies on costly, cutting-edge technology that must meet strict regulatory requirements. Although privacy concerns are higher for end users, if our safeguards are implemented the company should face a lower direct privacy risk. With a drive for quick metrics and financial returns there is high conflicting interest risk since these goals can clash with ethical considerations and user empowerment like the Apple case. Since Clarity prioritizes informed user consent, safeguards, and transparency, the risk of violating rights is low. 
 
 
 1.C.1.4 OKR 1 Ethical Safeguards:
 
 To mitigate these risks, Clarity should prioritize transparency, privacy, protection, fairness, and responsible design. 
-First, our Ai system will clearly communicate to users how recommendations are determined. For instance, users will receive concise, accessible explanations detailing the data and reasoning behind decisions when the AI system provides personalized content and explanations. 
 
-To strengthen data privacy safeguards, we will implement AES-256 encryption standards for data encryption [2]. This will be necessary encryption protocol for data storage and transmission. We will also be actively involving cybersecurity experts to regularly audit our cloud infrastructure for vulnerabilities. Users will also have full control over their personal data through intuitive privacy settings, designed to comply with data protections regulations. 
+First, our AI system will clearly communicate to users how recommendations are determined. For instance, users will receive concise, accessible explanations detailing the data and reasoning behind decisions when the AI system provides personalized content and explanations. 
 
-To address fairness and algorithmic bias, Clarity will regular audit AI models to verify equal performance across diverse student demographics. Collaborating with educational and ethical experts, these audits will check for biases related age, gender, ethnicity, and socioeconomic status. If bias is detected, corrective measures such as retraining the model with balanced datasets will be implemented. 
-Finally, we prioritize genuine user engagement over purely statistical completion metrics to avoid manipulative onboarding practices. Success metrics will emphasize meaningful user interactions and actual learning outcomes. For example, we will monitor user satisfaction scores, knowledge retention rates, and long-term engagement rather than just superficial metrics alone. 
+To strengthen data privacy safeguards, we will implement AES-256 encryption standards for data encryption [3]. This will be the necessary encryption protocol for data storage and transmission. We will also be actively involving cybersecurity experts to regularly audit our cloud infrastructure for vulnerabilities. Users will also have full control over their personal data through intuitive privacy settings, designed to comply with data protections regulations. 
+
+To ensure fairness and prevent algorithmic bias, Clarity will regularly audit AI models to verify equal performance across diverse student demographics. Collaborating with educational and ethical experts, these audits will check for biases related to age, gender, ethnicity, and socioeconomic status. If bias is detected, the model must be retrained with more balanced datasets. 
+
+Finally, by monitoring key performance indicators like onboarding rates, satisfaction scores, knowledge retention, and overall engagement, we can be confident that our ethical safeguards are not only protecting our users but also enriching their learning experience.
 
 #TRUNG LAO THIS IS YOUR SECTION
 
@@ -145,4 +152,9 @@ Solutions to Address Ethical Issues: Bias Mitigation: Conduct frequent audits an
 
 5 References:
 
+[1] A. Haran, “Australian Universities Investigate Online Exam Tool Data Breach,” iTnews, Aug. 4, 2020. [Online]. Available: https://www.itnews.com.au/news/australian-universities-investigate-online-exam-tool-data-breach-551373. [Accessed: Mar. 1, 2025]
+
+[2] Apple Inv. V. Pepper, 587 U.S. (2019). [Online]. Available: https://www.supremecourt.gov/opinions/18pdf/17-204_bq7d.pdf [Accessed Mar 7, 2025]
+ 
+[3] B. Ertl, “Ultimate Guide to AES 256 Encryption: Strengthening Data Protection for Unbreakable Security,” Kiteworks. https://www.kiteworks.com/secure-file-sharing/ultimate-guide-to-aes-256-encryption/ [Accessed: Mar 6, 2025]
 
