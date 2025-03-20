@@ -272,29 +272,3 @@ ensuring compliance with regulations
 1.C.3.4 OKR 3 Ethical Safeguards
 
 Transparency avoids these hazards by conducting bias audits, exposing AI decision-making, encrypting data, and following privacy regulations. AI should assist teachers and not substitute for them, with human oversight in place. It is measured as effective through third-party AI audits, privacy tests for compliance, and user survey feedback. Success is exemplified by Knewton, which reduced AI bias through diverse datasets and transparency reporting, a trajectory Clarity wants to follow.
-
-
-2: Cultural Policy 
-
-2.A. Core Values:
-
-2.B. Motivation:
-
-2.C. Summary
-
-3: Ethics Policy
-
-3.A. Core Items:
-
-3.B. Board:
-
-4 Youtube Presentation:
-
-5 References:
-
-[1] A. Haran, “Australian Universities Investigate Online Exam Tool Data Breach,” iTnews, Aug. 4, 2020. [Online]. Available: https://www.itnews.com.au/news/australian-universities-investigate-online-exam-tool-data-breach-551373. [Accessed: Mar. 1, 2025]
-
-[2] Apple Inv. V. Pepper, 587 U.S. (2019). [Online]. Available: https://www.supremecourt.gov/opinions/18pdf/17-204_bq7d.pdf [Accessed Mar 7, 2025]
- 
-[3] B. Ertl, “Ultimate Guide to AES 256 Encryption: Strengthening Data Protection for Unbreakable Security,” Kiteworks. https://www.kiteworks.com/secure-file-sharing/ultimate-guide-to-aes-256-encryption/ [Accessed: Mar 6, 2025]
-
