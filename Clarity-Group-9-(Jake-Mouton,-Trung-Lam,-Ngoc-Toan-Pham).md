@@ -257,6 +257,17 @@ They are measured by engagement time (time spent on the site), drop-off (student
 
 AI in learning is morally unsound in terms of algorithmic bias, data privacy, and automation over-reliance. AI bias could favor certain groups, data privacy has to comply with GDPR and FERPA, and high AI usage could limit human interaction. A real case, AlgorEAU v. European Education Board (2020), showed how discriminatory AI grading penalized disadvantaged students. Moral risks include privacy vulnerabilities for students, loss of teacher autonomy, and financial risks for institutions.
 
+![image](https://github.com/user-attachments/assets/892a266c-2673-4e7d-bad6-54a400937314)
+
+Analysis of Ethical Impact Risk: 
+
+● Students: Privacy is a concern because AI collects sensitive engagement 
+data. Competing interests happen when AI recommendations are not aligned with 
+human educator wants. 
+● Educators: AI will replace some traditional teaching 
+methods, which will create issues of job security and instructional control. 
+● Institutions: A high financial risk exists in developing and maintaining AI models while 
+ensuring compliance with regulations
 
 1.C.3.4 OKR 3 Ethical Safeguards
 
