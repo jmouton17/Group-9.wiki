@@ -106,9 +106,142 @@ We should launch an upgraded analytics dashboard with at least 5 new AI-driven i
 
 1.C.2.2 OKR 2 Metric(s) with Experiment(s):
 
+Metric: 
+Educator Perception & Usability (Survey Results on AI Insights) - - 
+
+Definition:
+Measured by a post-usage survey, where at least 70% of educators should rate 
+Clarity’s AI insights as useful (7 or higher on a 10-point scale). 
+
+Experiment Design: 
++ Participants: The same 500 educators participating in dashboard engagement tracking. 
++ Measurement Approach: Educators who rate usefulness at 7 or higher are considered part of 
+the adoption success rate. - 
+Evaluation: Analyze responses to determine the overall satisfaction score. Identify 
+common themes in open-ended responses to inform future improvements. 
+
 1.C.2.3 OKR 2 Ethical Impact(s)/Issues(s)
 
+Many ethical issues might surface when Clarity Analytics incorporates AI-driven insights 
+into education, especially those pertaining to data protection, algorithmic bias, financial 
+hazards, and possible conflicts of interest.  For implementation to be equitable and 
+responsible, these issues must be resolved. Using AI to predict student performance in U.S. 
+school systems are one real-world example that brings to light comparable ethical issues.  A 
+University of California, Berkeley research, for instance, discovered that AI-based student 
+monitoring systems preferentially highlighted low-income and minority students for possible 
+academic difficulties, hence perpetuating preexisting prejudices in educational institutions.  
+This situation is pertinent to Clarity as it too employs AI to forecast student learning 
+patterns, which may inadvertently benefit or penalize some groups.
+
+![image](https://github.com/user-attachments/assets/ea529490-27ee-46d2-9058-5c526b4d7d5e)
+
+Analysis of Ethical Impact Risk (One Point Per Stakeholder in Table)
+ 
+1. Educators 
+
+• Privacy Risk (Mid): AI-driven insights gather data on student performance and 
+classroom conduct, which may disclose private information regarding the efficacy of 
+instruction.  When utilized improperly, it may result in unjust assessments or worries 
+about job security. 
+
+• Conflicting Interest Risk (High): Teachers could feel under pressure to provide 
+particular educational materials that benefit business partners rather than pupils if 
+Clarity collaborates with ed-tech companies. 
+
+• Violation of Rights (Mid): By depending too much on automated insights rather than expert 
+judgment, AI suggestions may inadvertently restrict a teacher's autonomy. 
+
+2. Students 
+
+• Privacy Risk (High): AI forecasts are based on a wealth of student data, including as 
+attendance, conduct, and performance indicators. If compromised, this information may 
+reveal private learning difficulties to uninvited parties. 
+
+• Conflicting Interest Risk (Mid): AI-based learning suggestions could disadvantage 
+neurodivergent or differently abled pupils by favoring those with regular engagement 
+habits. 
+
+• Violation of Rights (High): Underestimating students from underrepresented 
+backgrounds are one example of how biased AI algorithms may perpetuate systemic 
+injustices. This can unjustly restrict future possibilities if it is used for tracking or 
+grading. 
+
+3. School Administrators 
+
+• Financial Risk (Mid): Why Integrating Clarity into current IT infrastructure may 
+require a large financial commitment from schools.  Budgetary allocations may become 
+contentious if the outcomes do not outweigh the expenses. 
+
+• Conflicting Interest Risk (High): Administrators may prioritize performance-based 
+financing for particular student groups based on Clarity's insights, which might result 
+in unintentional discrepancies in the distribution of resources.
+ 
+4. Clarity (Company) 
+
+• Financial Risk (High): The business may experience financial instability if privacy 
+issues result in fines from the government or legal action. 
+
+• Conflicting Interest Risk (High): Legislators or corporate sponsors may put pressure on 
+the business to modify AI models in ways that prioritize particular educational trends 
+above the actual requirements of students. 
+
+• Privacy Risk (Mid): Large volumes of private student data storage raise the possibility 
+of data breaches, which might harm a company's image. 
+
+5. Government Regulators - Violation of Rights (Mid): Laws like FERPA (Family Educational Rights and Privacy Act) 
+and student rights must be balanced with AI innovation. Student data may be at risk if rules 
+don't keep up with technological advancements. 
+
+Conclusion 
+
+To mitigate these risks, Clarity must ensure data transparency, AI bias reduction, and 
+educator control over insights. Establishing clear privacy policies, bias audits, and 
+independent oversight boards can help build trust among educators, students, and institutions.
+
 1.C.2.4 OKR 2 Ethical Safeguards:
+
+Ethical Safeguards for Clarity Analytics 
+
+To mitigate the ethical risks identified in Section 3, Clarity will implement safeguards 
+focused on data privacy, AI bias reduction, and transparency. These safeguards will be 
+designed with input from educators, AI ethics experts, and legal professionals to ensure they 
+address the concerns of all stakeholders.
+
+1. Data Privacy Safeguard: Differential Privacy Implementation 
+
+Description 
+
+Differential privacy strategies will be used by Clarity to safeguard educator and student 
+data. This technique permits the extraction of significant insights while guaranteeing that 
+individual student data cannot be reverse-engineered from AI-generated reports. Differential 
+privacy is the gold standard for safeguarding private information while preserving its 
+analytical value, according to research by Dwork & Roth (2014). 
+
+Implementation Steps 
+
+1. Data Anonymization: Pseudonymous identifiers will be used in place of personally 
+identifiable information (PII). 
+
+2. Noise Injection: To avoid re-identification, randomized data perturbation techniques will 
+be used prior to AI model training. 
+
+3. Access Control: Administrators and teachers won't have access to individual student 
+information: they will only have access to aggregate insights.
+ 
+4. Who is Involved? 
+
+• Data privacy experts (hired from organizations like the Electronic Frontier Foundation) 
+• Legal consultants (to ensure compliance with FERPA & GDPR) 
+• School IT departments (to manage secure storage and access) 
+Measuring Effectiveness 
+• Conduct privacy audits quarterly to check if data can be reverse-engineered. 
+• Measure breach incidents and report any unauthorized data access attempts.
+
+In conclusion 
+
+Clarity can provide ethical AI deployment in learning analytics while fostering trust 
+among educators, students, and institutions by combining real-time transparency features, 
+bias-aware AI training, and differential privacy
 
 #NGOC TOAN PHAM THIS IS YOUR SECTION
 
