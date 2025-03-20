@@ -94,7 +94,7 @@ To ensure fairness and prevent algorithmic bias, Clarity will regularly audit AI
 
 Finally, by monitoring key performance indicators like onboarding rates, satisfaction scores, knowledge retention, and overall engagement, we can be confident that our ethical safeguards are not only protecting our users but also enriching their learning experience.
 
-#TRUNG LAO THIS IS YOUR SECTION
+#TRUNG LAM THIS IS YOUR SECTION
 
 ## 1.C.2.1 OKR 2 Objective and Key Result:
 
