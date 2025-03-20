@@ -1,6 +1,6 @@
-1: Ethical Business Plan
+# 1: Ethical Business Plan
 
-1.A. Company Name:
+# 1.A. Company Name:
 
  Clarity
 
