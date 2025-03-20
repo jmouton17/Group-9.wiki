@@ -4,23 +4,23 @@
 
  Clarity
 
-1.B. Long-Term Vision Statement:
+# 1.B. Long-Term Vision Statement:
 
 Clarity is an AI-driven education platform that personalizes learning experiences through adaptive content, real-time performances analytics, and AI-powered tutoring. Our company envisions a future where education is no longer a one-size-fits-all system, but a dynamic and personalized journey for every learner, regardless of their background or location. Our long-term vision is to democratize access to high-quality, tailored education globally, leveraging the power of artificial intelligence to unlock each individual’s unique potential. Our platform serves multiple stakeholders, including students seeking customized learning, educators, institutions aiming to improve academic outcomes, regulators such as the DOE, and parents tracking progress. Our primary customer base includes high school and college students aged 15-25 from diverse racial backgrounds and varying socioeconomic statuses. Interests typically include technology, personalized learning, and educational achievement. Computation is handled via cloud-based AI models that analyze user interactions in real time, while data is securely stored on encrypted cloud servers to ensure scalability and privacy. We strive to create a world where learning is engaging, effective, and adapts to the evolving needs of individuals and society to foster a culture of lifelong learning and empowerment to ensure every learner reaches their full potential.
 
-1.B.1 Goals:
+## 1.B.1 Goals:
 
  Our primary goal is to revolutionize the education landscape by creating an AI-driven platform for all individuals that personalizes learning experiences at scale. We aim to achieve this by developing sophisticated AI algorithms that are constantly updated to keep up with cutting edge machine learning methods and papers, that can understand individual learning styles, preferences, and paces to adapt any and all learning content to fit all needs. 
 
-1.B.2 Idea Origination:
+## 1.B.2 Idea Origination:
 
  The idea for Clarity comes from the deep lifelong frustration with the limits of traditional standardized education systems, particularly public education systems with declining test scores that have reached dramatically low levels in recent years in America. Many educational models fail to cater to the diverse needs of learners, leaving the learner often disengaged or struggling to keep up. Observing the rapid advancement of artificial intelligence, particularly in large language model's growing ability to learn and explain complex concepts, sparked the inspiration behind Clarity. 
  
-1.B.3 Purpose/Values/Mission:
+## 1.B.3 Purpose/Values/Mission:
 
  The core purpose of Clarity is to empower all learners to reach their full potential through a personalized education. Our values are deeply rooted in ethical principles and a commitment to social good.
 
-1.B.4 Key Questions:
+## 1.B.4 Key Questions:
 
  How can we ensure that personalized learning remains accessible and equitable while rigorously protecting each user's data privacy?
 
@@ -31,19 +31,19 @@ Clarity is an AI-driven education platform that personalizes learning experience
 
 #JAKES SECTION
 
-1.C. Strategy with Ethical Impacts AND Ethical Safeguards:
+# 1.C. Strategy with Ethical Impacts AND Ethical Safeguards:
 
-1.C.1.1 OKR 1 Objective and Key Result:
+## 1.C.1.1 OKR 1 Objective and Key Result:
 
  Clarity will enhance user accessibility and engagement by implementing an AI-driven onboarding system that personalizes learning paths based on user preferences and needs to achieve a 75% onboarding completion rate within 6 months. This is defined as users complete profile setup and finishing the first interactive module. Our primary demographic includes students aged 15-25, coming from varying socioeconomic background, and diverse racial and ethnic groups. Their interests generally center around technology, personalized learning methods, and academic improvement. Key stakeholders as mentioned above are the students, educators, institutions adopting the technology, parents overseeing their children’s education, and governmental bodies such as the US department of Education that regulate data protection standards. The relationship between stakeholders in Clarity’s ecosystem revolves around a shared goal of improved educational outcomes. 
 
-1.C.1.2 OKR 1 Metric(s) with Experiment(s):
+## 1.C.1.2 OKR 1 Metric(s) with Experiment(s):
 
 One metric will be the percentage of users who complete both the profile setup and the first interactive module out of the total users who start the onboarding process. We will calculate the onboarding completion rate by taking the number of users who complete onboarding divided by the number of users who start onboarding, then multiply that number by 100. 
 
 For this first experiment we will identify drop-off points in the onboarding process to optimize completion rates by using internal analytics tools such as Google analytics. We will track how many steps are completed in the onboarding process. Steps such as account creation, profile setup, a quiz to test their learning preference, and their first interactive module. After analyzing the drop-off rates, we will run an A/B test to compare different onboarding flows to see which improves completion rates. If onboarding completion reaches 75% or higher, the experiment is successful.
 
-1.C.1.3 OKR 1 Ethical Impact(s)/Issues(s)
+## 1.C.1.3 OKR 1 Ethical Impact(s)/Issues(s)
 
 Clarity's goal of making user onboarding more accessible and engaging with AI comes with a few ethical challenges. While AI-driven personalization can enhance learning experiences, it also raises concerns about data privacy, potential biases, and conflicts of interest.
 
@@ -82,7 +82,7 @@ Clarity Stakeholder Analysis:
 A high financial risk makes sense because the company relies on costly, cutting-edge technology that must meet strict regulatory requirements. Although privacy concerns are higher for end users, if our safeguards are implemented the company should face a lower direct privacy risk. With a drive for quick metrics and financial returns there is high conflicting interest risk since these goals can clash with ethical considerations and user empowerment like the Apple case. Since Clarity prioritizes informed user consent, safeguards, and transparency, the risk of violating rights is low. 
 
 
-1.C.1.4 OKR 1 Ethical Safeguards:
+## 1.C.1.4 OKR 1 Ethical Safeguards:
 
 To mitigate these risks, Clarity should prioritize transparency, privacy, protection, fairness, and responsible design. 
 
@@ -96,7 +96,7 @@ Finally, by monitoring key performance indicators like onboarding rates, satisfa
 
 #TRUNG LAO THIS IS YOUR SECTION
 
-1.C.2.1 OKR 2 Objective and Key Result:
+## 1.C.2.1 OKR 2 Objective and Key Result:
 
  Objective: 
 Strengthen data-driven insights for educators by enhancing Clarity’s analytics dashboard to provide real-time, actionable learning metrics.
@@ -104,7 +104,7 @@ Strengthen data-driven insights for educators by enhancing Clarity’s analytics
 Key Result:
 We should launch an upgraded analytics dashboard with at least 5 new AI-driven insights such as learning pace prediction, and engagement heatmaps by the end of Q3 and achieve a 20% increase in educator adoption of the analytics dashboard, measured by login frequency and feature utilization.
 
-1.C.2.2 OKR 2 Metric(s) with Experiment(s):
+## 1.C.2.2 OKR 2 Metric(s) with Experiment(s):
 
 Metric: 
 Educator Perception & Usability (Survey Results on AI Insights) - - 
@@ -120,7 +120,7 @@ the adoption success rate. -
 Evaluation: Analyze responses to determine the overall satisfaction score. Identify 
 common themes in open-ended responses to inform future improvements. 
 
-1.C.2.3 OKR 2 Ethical Impact(s)/Issues(s)
+## 1.C.2.3 OKR 2 Ethical Impact(s)/Issues(s)
 
 Many ethical issues might surface when Clarity Analytics incorporates AI-driven insights 
 into education, especially those pertaining to data protection, algorithmic bias, financial 
@@ -198,7 +198,7 @@ To mitigate these risks, Clarity must ensure data transparency, AI bias reductio
 educator control over insights. Establishing clear privacy policies, bias audits, and 
 independent oversight boards can help build trust among educators, students, and institutions.
 
-1.C.2.4 OKR 2 Ethical Safeguards:
+## 1.C.2.4 OKR 2 Ethical Safeguards:
 
 Ethical Safeguards for Clarity Analytics 
 
@@ -245,15 +245,15 @@ bias-aware AI training, and differential privacy
 
 #NGOC TOAN PHAM THIS IS YOUR SECTION
 
-1.C.3.1 OKR 3 Objective and Key Result
+## 1.C.3.1 OKR 3 Objective and Key Result
 
 Clarity addresses efforts to better AI-driven personalization by polishing adjustability against learner engagement and feedback. Clarity serves different kinds of students, such as those from underrepresented groups, and works alongside institutions, governments, and campaigning bodies. Its various stakeholders engage differently—learners benefit from AI recommendations but value privacy, teachers use AI to improve their instruction but are apprehensive of being automated out of jobs, and policymakers dictate controls. The most important results are to increase 20% higher participation, reduce drop-off by 15%, and increase learning retention by 25% within six months.
 
-1.C.3.2 OKR 3 Metric(s) with Experiment(s)
+## 1.C.3.2 OKR 3 Metric(s) with Experiment(s)
 
 They are measured by engagement time (time spent on the site), drop-off (students leaving the site after 30 days), and retention (quiz and assignment scores). They include A/B testing (contrast between AI-based vs. static learning), survey-based feedback (monthly student satisfaction surveys), and a six-month longitudinal study to assess knowledge retention. These guarantee Clarity's AI is optimized to enhance learning.
 
-1.C.3.3 OKR 3 Ethical Impact(s)/Issues(s)
+## 1.C.3.3 OKR 3 Ethical Impact(s)/Issues(s)
 
 AI in learning is morally unsound in terms of algorithmic bias, data privacy, and automation over-reliance. AI bias could favor certain groups, data privacy has to comply with GDPR and FERPA, and high AI usage could limit human interaction. A real case, AlgorEAU v. European Education Board (2020), showed how discriminatory AI grading penalized disadvantaged students. Moral risks include privacy vulnerabilities for students, loss of teacher autonomy, and financial risks for institutions.
 
@@ -269,6 +269,6 @@ methods, which will create issues of job security and instructional control.
 ● Institutions: A high financial risk exists in developing and maintaining AI models while 
 ensuring compliance with regulations
 
-1.C.3.4 OKR 3 Ethical Safeguards
+## 1.C.3.4 OKR 3 Ethical Safeguards
 
 Transparency avoids these hazards by conducting bias audits, exposing AI decision-making, encrypting data, and following privacy regulations. AI should assist teachers and not substitute for them, with human oversight in place. It is measured as effective through third-party AI audits, privacy tests for compliance, and user survey feedback. Success is exemplified by Knewton, which reduced AI bias through diverse datasets and transparency reporting, a trajectory Clarity wants to follow.
