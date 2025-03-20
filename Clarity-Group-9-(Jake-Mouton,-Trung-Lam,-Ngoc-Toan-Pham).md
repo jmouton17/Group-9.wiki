@@ -133,7 +133,7 @@ academic difficulties, hence perpetuating preexisting prejudices in educational 
 This situation is pertinent to Clarity as it too employs AI to forecast student learning 
 patterns, which may inadvertently benefit or penalize some groups.
 
-![image](https://github.com/user-attachments/assets/ea529490-27ee-46d2-9058-5c526b4d7d5e)
+![image](https://github.com/user-attachments/assets/12c88c74-6453-49a9-9355-9fe561fb75af)
 
 Analysis of Ethical Impact Risk (One Point Per Stakeholder in Table)
  
