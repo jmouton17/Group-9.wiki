@@ -5,3 +5,5 @@
 [2] Apple Inv. V. Pepper, 587 U.S. (2019). [Online]. Available: https://www.supremecourt.gov/opinions/18pdf/17-204_bq7d.pdf [Accessed Mar 7, 2025]
 
 [3] B. Ertl, “Ultimate Guide to AES 256 Encryption: Strengthening Data Protection for Unbreakable Security,” Kiteworks. https://www.kiteworks.com/secure-file-sharing/ultimate-guide-to-aes-256-encryption/ [Accessed: Mar 6, 2025]
+
+[4] “Knewton Personalizes Learning with the Power of AI,” Harvard Business School Digital Initiative. [Online]. Available: https://d3.harvard.edu/platform-digit/submission/knewton-personalizes-learning-with-the-power-of-ai/. [Accessed: Mar, 20, 2025].
