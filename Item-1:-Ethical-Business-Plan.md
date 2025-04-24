@@ -200,4 +200,4 @@ A high financial risk exists in developing and maintaining AI models while ensur
 
 ## 1.C.3.4 OKR 3 Ethical Safeguards
 
-Transparency avoids these hazards by conducting bias audits, exposing AI decision-making, encrypting data, and following privacy regulations. AI should assist teachers and not substitute for them, with human oversight in place. It is measured as effective through third-party AI audits, privacy tests for compliance, and user survey feedback. Success is exemplified by Knewton, which reduced AI bias through diverse datasets and transparency reporting, a trajectory Clarity wants to follow.
+Transparency avoids these hazards by conducting bias audits, exposing AI decision-making, encrypting data, and following privacy regulations. AI should assist teachers and not substitute for them, with human oversight in place. It is measured as effective through third-party AI audits, privacy tests for compliance, and user survey feedback. Success is exemplified by Knewton [4], which reduced AI bias through diverse datasets and transparency reporting, a trajectory Clarity wants to follow.
