@@ -26,13 +26,11 @@ We strive to create a world where learning is engaging, effective, and adapts to
 
 ## 1.B.4 Key Questions:
 
- How can we ensure that personalized learning remains accessible and equitable while rigorously protecting each user's data privacy?
+How can Clarity use AI to close educational gaps and create lasting impact across diverse communities?
 
- In what ways can artificial intelligence support and enhance human teaching to preserve teacher jobs and the teacher-student connection?
+What drives our passion for reimagining education, and how do we keep that at the center of everything we build?
 
- How do we continue to identify and correct biases within the algorithms so that every learner from every background receives fair and balanced educational content?
-
-
+How can we balance innovation with responsibility, ensuring that every feature we release builds trust and serves learners first?
 
 # 1.C. Strategy with Ethical Impacts AND Ethical Safeguards:
 
