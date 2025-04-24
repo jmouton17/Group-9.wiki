@@ -1,4 +1,4 @@
-Item 5 References:
+# References:
 
 [1] A. Croll and B. Yoskovitz, Lean Analytics: Use Data to Build a Better Startup Faster,
 O'Reilly Media, 2013.
