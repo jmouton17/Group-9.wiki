@@ -23,10 +23,7 @@ World with OKRs, Portfolio, Mar. 2018.
 
 [10] R. Luckin, W. Holmes, M. Griffiths, and L. Forcier, "Artificial Intelligence in Education,"
 ACM Spectrum, Mar. 2016.
+
 [11] U.S. Department of Education, Office of Educational Technology, "National Education
 Technology Plan 2017," Washington, D.C., U.S. Department of Education, Mar. 2017.
 2014.
-
-[12] W. Holmes, M. Bialik, R. Luckin, and B. Williamson, "Ethics of Artificial Intelligence in
-Education: Towards a Framework for Ethical Assessment," Learning, Media and Technology,
-vol. 44, no. 1, pp. 46-61, 2019.
