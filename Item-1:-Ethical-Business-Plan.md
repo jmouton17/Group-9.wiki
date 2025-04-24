@@ -113,7 +113,7 @@ For the second experiment we will take 500 educators participating in dashboard 
 
 Many ethical issues might surface when Clarity Analytics incorporates AI-driven insights into education, especially those pertaining to data protection, algorithmic bias, financial hazards, and possible conflicts of interest.
  
-For implementation to be equitable and responsible, these issues must be resolved. Using AI to predict student performance in U.S. school systems are one real-world example that brings to light comparable ethical issues. A University of California, Berkeley research, for instance, discovered that AI-based student monitoring systems preferentially highlighted low-income and minority students for possible academic difficulties, hence perpetuating preexisting prejudices in educational institutions.
+For implementation to be equitable and responsible, these issues must be resolved. Using AI to predict student performance in U.S. school systems are one real-world example that brings to light comparable ethical issues. A University of California, Berkeley research, for instance, discovered that AI-based student monitoring systems preferentially highlighted low-income and minority students for possible academic difficulties, hence perpetuating preexisting prejudices in educational institutions [4].
 
 This situation is pertinent to Clarity as it too employs AI to forecast student learning patterns, which may inadvertently benefit or penalize some groups.
 
@@ -198,4 +198,4 @@ A high financial risk exists in developing and maintaining AI models while ensur
 
 ## 1.C.3.4 OKR 3 Ethical Safeguards
 
-Transparency avoids these hazards by conducting bias audits, exposing AI decision-making, encrypting data, and following privacy regulations. AI should assist teachers and not substitute for them, with human oversight in place. It is measured as effective through third-party AI audits, privacy tests for compliance, and user survey feedback. Success is exemplified by Knewton [4], which reduced AI bias through diverse datasets and transparency reporting, a trajectory Clarity wants to follow.
+Transparency avoids these hazards by conducting bias audits, exposing AI decision-making, encrypting data, and following privacy regulations. AI should assist teachers and not substitute for them, with human oversight in place. It is measured as effective through third-party AI audits, privacy tests for compliance, and user survey feedback. Success is exemplified by Knewton [5], which reduced AI bias through diverse datasets and transparency reporting, a trajectory Clarity wants to follow.
